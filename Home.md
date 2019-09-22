@@ -26,5 +26,7 @@ assim confirma sua reserva. No fim uma janela é apresentada com o
 resumo de dia, horário e quantidade de pessoas e um código de
 confirmação com o qual o usuário pode comprovar sua reserva.
 Com esse código de verificação o cliente pode também consultar a sua
-reserva. 
+reserva.  
+
+
 
