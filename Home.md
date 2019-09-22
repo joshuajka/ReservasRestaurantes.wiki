@@ -1,18 +1,18 @@
-Welcome to the ReservasRestaurantes wiki!
-Sistema de reservas em um restaurante
-Requisitos:
-Aspectos:
-• Visual:
+#Welcome to the ReservasRestaurantes wiki!
+# Sistema de reservas em um restaurante
+## Requisitos:
+### Aspectos:
+* Visual:
 Tela simples com janelas e botões grandes que preze pela boa experiência
 do usuário e seja intuitivo quanto a usabilidade com cores neutras em uma
 grade entre vermelho,preto e branco. Interface objetiva sem muitas
 animações.
-• Funcional:
+* Funcional:
 Sistema web conectado a um servidor que utilize de um banco de dados
 para o controle das reservas, que trate das solicitações e encaminhe as
 mensagens de confirmação ou indisponibilidade de mesas para
 determinada situação de data, horário e quantidade de pessoas.
-• Estrutural:
+*  Estrutural:
 Antes de tudo o restaurante deve cadastrar, mapa de mesas, horários e dias
 de funcionamento. Em seguida Usuários poderão utilizar o sistema, tanto
 para consultar uma reserva, quanto para realizar.
